@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --amazon-dark: #131921;
+    --amazon-light: #232f3e;
+    --amazon-gold: #febd69;
+    --amazon-gold-hover: #f3a847;
+    --btn-primary: #ffd814;
+    --btn-primary-hover: #f7ca00;
+    --btn-secondary: #f0c14b;
+    --bg-gray: #eaeded;
+    --text-dark: #0f1111;
+    --text-muted: #565959;
+    --border-color: #ddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-gray);
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: var(--amazon-dark);
+    color: white;
+}
+
+.top-nav {
+    padding: 0.5rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.logo span {
+    color: var(--amazon-gold);
+}
+
+.search-container {
+    flex: 1;
+    display: flex;
+    max-width: 800px;
+}
+
+.search-container select {
+    padding: 0.5rem;
+    background: #f3f3f3;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    border-right: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    border: none;
+    outline: none;
+}
+
+.search-btn {
+    background-color: var(--amazon-gold);
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.search-btn:hover {
+    background-color: var(--amazon-gold-hover);
+}
+
+.nav-right {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-item .line-1 {
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+
+.nav-item .line-2 {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.cart-icon {
+    font-size: 1.5rem;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--amazon-gold);
+    color: var(--amazon-dark);
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+/* Secondary Nav */
+.sub-nav {
+    background-color: var(--amazon-light);
+    padding: 0.5rem 2rem;
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.85rem;
+}
+
+.sub-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.sub-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #a88734;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-amazon {
+    background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+    color: #111;
+}
+
+.btn-amazon:hover {
+    background: linear-gradient(to bottom, #f5d78e, #eeb933);
+}
+
+.btn-primary {
+    background-color: var(--btn-primary);
+    border-color: #a88734;
+}
+
+.btn-primary:hover {
+    background-color: var(--btn-primary-hover);
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+/* Layout */
+.container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--amazon-light);
+    color: white;
+    margin-top: 3rem;
+}
+
+.back-to-top {
+    background-color: #37475a;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    padding: 3rem 5%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-column h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-column ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.footer-column ul li a:hover {
+    text-decoration: underline;
+}
